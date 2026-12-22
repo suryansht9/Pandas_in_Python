@@ -1,0 +1,13 @@
+
+# Writing into a file
+file = open("student.txt", "w")
+file.write("Welcome to BCA Python Practical")
+file.close()
+
+# Reading from a file
+file = open("student.txt", "r")
+data = file.read()
+
+print(data)
+
+file.close()
